@@ -1,0 +1,47 @@
+body{
+    background-image:url(runers.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+}
+
+.box{
+    
+    /* background-color:white; */
+    padding: 50px;
+    width: 200px;
+    text-align: center;
+    border-radius: 200px;
+    box-shadow: 0 0 30px rgb(14, 14, 14);
+    margin-right: 400px;
+}
+
+button{
+    padding: 8px;
+    margin: 7px;
+    border-radius: 50px;
+    box-shadow: 0 0 50px black;
+    cursor: pointer;
+    color: rgb(229, 226, 226);
+    background-color: rgb(9, 9, 9);
+    font-family: "Eater", serif;
+    
+}
+
+h2{
+  font-family: "Eater", serif;
+  font-weight:bold;
+  font-style: normal;
+  font-size: 30px;
+
+
+
+}
+
+h1{
+    font-size: 50px;
+}
+
